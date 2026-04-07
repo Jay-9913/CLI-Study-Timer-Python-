@@ -1,0 +1,4 @@
+timer.log
+sessions.csv
+__pycache__/
+*.pyc
